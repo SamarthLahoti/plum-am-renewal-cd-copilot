@@ -1,0 +1,29 @@
+claim_id,policy_id,account_id,employee_id,patient_relation,employee_employment_status,claim_bucket,claim_status,paid_amount,outstanding_reserve_amount,reserve_age_days,mode,discharge_tat_mins,diagnosis_tag,loss_run_as_of
+CLM-101,POL-GMC-101,ACC-01,EMP-103,Self,Exited,Routine,Settled,64000,0,0,Cashless,38,Dengue Fever,2026-12-15
+CLM-102,POL-GMC-101,ACC-01,EMP-104,Parent,Exited,Chronic,PreAuth_Approved,0,115000,12,Cashless,44,Cardiac Angioplasty,2026-12-15
+CLM-103,POL-GMC-101,ACC-01,EMP-105,Spouse,Exited,Routine,Outstanding,0,38000,18,Reimbursement,0,Maternity Normal,2026-12-15
+CLM-104,POL-GMC-101,ACC-01,EMP-120,Self,Active,Routine,Settled,480000,0,0,Cashless,41,Routine Portfolio Batch,2026-12-15
+CLM-105,POL-GMC-101,ACC-01,EMP-121,Parent,Active,Chronic,Settled,410000,0,0,Cashless,47,Chronic Renal & Cardiac,2026-12-15
+CLM-201,POL-GMC-102,ACC-02,EMP-210,Self,Active,Lightning_Strike,Settled,1450000,0,0,Cashless,52,Oncology Bone Marrow,2026-12-15
+CLM-202,POL-GMC-102,ACC-02,EMP-211,Spouse,Active,Lightning_Strike,Settled,1180000,0,0,Cashless,49,ICU Polytrauma Surgery,2026-12-15
+CLM-203,POL-GMC-102,ACC-02,EMP-219,Self,Exited,Routine,Settled,440000,0,0,Cashless,40,Orthopedic ACL Reconstruction,2026-12-15
+CLM-204,POL-GMC-102,ACC-02,EMP-214,Parent,Active,Chronic,Outstanding,0,520000,84,Reimbursement,0,Cardiac Stale Reserve,2026-12-15
+CLM-205,POL-GMC-102,ACC-02,EMP-215,Parent,Active,Chronic,Settled,1120000,0,0,Cashless,45,Parental Cardiac & Diabetes Cohort,2026-12-15
+CLM-206,POL-GMC-102,ACC-02,EMP-216,Parent,Active,Chronic,Settled,540000,0,0,Cashless,39,Parental Cataract & Dialysis Cohort,2026-12-15
+CLM-207,POL-GMC-102,ACC-02,EMP-217,Self,Active,Routine,Settled,580000,0,0,Cashless,37,Employee Routine & Maternity Cohort,2026-12-15
+CLM-208,POL-GMC-102,ACC-02,EMP-218,Parent,Active,Chronic,Outstanding,0,62000,14,Reimbursement,0,Parental Respiratory Care,2026-12-15
+CLM-301,POL-GMC-103A,ACC-03,EMP-302,Self,Exited,Routine,Settled,92000,0,0,Cashless,55,Appendectomy,2026-12-15
+CLM-302,POL-GMC-103A,ACC-03,EMP-310,Parent,Active,Chronic,Settled,1140000,0,0,Cashless,88,Parental Chronic Metabolic & Cardiac,2026-12-15
+CLM-303,POL-GMC-103A,ACC-03,EMP-311,Self,Active,Chronic,Settled,820000,0,0,Cashless,79,Employee Chronic Hypertension & Ortho,2026-12-15
+CLM-304,POL-GMC-103A,ACC-03,EMP-312,Spouse,Active,Routine,Settled,490000,0,0,Cashless,64,Maternity Cohort,2026-12-15
+CLM-305,POL-GMC-103A,ACC-03,EMP-313,Parent,Active,Chronic,Outstanding,0,220000,22,Reimbursement,0,Parental Hospitalization,2026-12-15
+CLM-306,POL-GMC-103A,ACC-03,EMP-314,Self,Active,Routine,Rejected,45000,0,0,Reimbursement,0,OPD Non-Payable Exclusion,2026-12-15
+CLM-401,POL-GMC-104,ACC-04,EMP-410,Parent,Active,Chronic,Settled,680000,0,0,Cashless,43,Parental Cardiac Cohort,2026-12-15
+CLM-402,POL-GMC-104,ACC-04,EMP-411,Self,Active,Routine,Settled,490000,0,0,Cashless,36,Routine Employee Cohort,2026-12-15
+CLM-501,POL-GMC-105,ACC-05,EMP-510,Self,Active,Routine,Settled,460000,0,0,Cashless,35,Routine Employee Claims,2026-12-15
+CLM-502,POL-GMC-105,ACC-05,EMP-511,Spouse,Active,Routine,Settled,285000,0,0,Cashless,37,Maternity & Pediatric Claims,2026-12-15
+CLM-601,POL-GMC-106,ACC-06,EMP-610,Self,Active,Routine,Settled,390000,0,0,Cashless,48,Stale Loss Run Entry,2026-11-24
+CLM-701,POL-GMC-107,ACC-07,EMP-710,Self,Active,Routine,Settled,940000,0,0,Cashless,39,Routine & Preventive Cohort,2026-12-15
+CLM-801,POL-GMC-108,ACC-08,EMP-810,Self,Active,Routine,Settled,310000,0,0,Cashless,34,Routine Claims,2026-12-15
+CLM-901,POL-GMC-109,ACC-09,EMP-910,Self,Active,Routine,Settled,1560000,0,0,Cashless,41,Enterprise Routine & Maternity,2026-12-15
+CLM-1001,POL-GMC-110,ACC-10,EMP-1010,Self,Active,Routine,Settled,410000,0,0,Cashless,38,Routine Claims,2026-12-15

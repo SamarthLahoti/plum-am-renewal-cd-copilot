@@ -1,0 +1,12 @@
+account_id,company_name,segment,am_owner,pod_name,policy_id,policy_type,insurer,policy_start,policy_end,initial_premium_ex_gst,opening_cd_balance,ibnr_factor_pct,current_wellness_addons,hr_contact_email
+ACC-01,ZestPay Fintech Pvt Ltd,Mid-Market,Ananya Rao,Pod-Growth,POL-GMC-101,GMC,ICICI Lombard,2026-04-01,2027-03-31,2400000,250000,4.0,None,priya.hr@zestpay.in
+ACC-02,NexaLogix GCC India,Enterprise,Siddharth Menon,Pod-Enterprise,POL-GMC-102,GMC,Niva Bupa,2026-02-15,2027-02-14,4800000,750000,4.0,Telehealth,cfo-office@nexalogix.com
+ACC-03,KisanKart AgriTech Retail,Mid-Market,Ananya Rao,Pod-Growth,POL-GMC-103A,GMC,Care Health,2026-03-01,2027-02-28,3000000,220000,4.0,None,people@kisankart.in
+ACC-03,KisanKart AgriTech Retail,Mid-Market,Ananya Rao,Pod-Growth,POL-GTL-103B,GTL,HDFC Life,2026-07-01,2027-06-30,450000,165000,0.0,None,people@kisankart.in
+ACC-04,CloudVeda Enterprise SaaS,Enterprise,Siddharth Menon,Pod-Enterprise,POL-GMC-104,GMC,HDFC ERGO,2026-07-01,2027-06-30,3600000,480000,3.5,Telehealth,hr-ops@cloudveda.io
+ACC-05,FinBridge Wealth Advisory,SME,Ananya Rao,Pod-Growth,POL-GMC-105,GMC,ICICI Lombard,2026-02-22,2027-02-21,1800000,290000,3.0,None,admin@finbridge.co.in
+ACC-06,DataPulse AI Labs,SME,Rohan Kulkarni,Pod-Growth,POL-GMC-106,GMC,Care Health,2026-03-10,2027-03-09,1500000,180000,4.0,None,ops@datapulse.ai
+ACC-07,Verdant CleanTech Energy,Mid-Market,Siddharth Menon,Pod-Enterprise,POL-GMC-107,GMC,ICICI Lombard,2026-06-01,2027-05-31,2800000,520000,3.5,Telehealth+Checkups,hr@verdantenergy.in
+ACC-08,PixelForge Interactive Studios,SME,Rohan Kulkarni,Pod-Growth,POL-GMC-108,GMC,Niva Bupa,2026-08-01,2027-07-31,1400000,280000,3.0,Telehealth,talent@pixelforge.gg
+ACC-09,MetroMed Diagnostics Ltd,Enterprise,Siddharth Menon,Pod-Enterprise,POL-GMC-109,GMC,HDFC ERGO,2026-07-15,2027-07-14,5200000,960000,4.0,Telehealth+Checkups,benefits@metromed.in
+ACC-10,BharatCraft Consumer Brands,Mid-Market,Rohan Kulkarni,Pod-Growth,POL-GMC-110,GMC,ICICI Lombard,2026-09-01,2027-08-31,2100000,390000,3.5,Telehealth,hr@bharatcraft.com

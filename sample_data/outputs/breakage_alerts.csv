@@ -1,0 +1,2 @@
+policy_id,account_id,company_name,am_owner,error_codes,error_details,detected_at
+POL-GMC-106,ACC-06,DataPulse AI Labs,Rohan Kulkarni,CORRUPTED_NEGATIVE_ACTUAL_AMOUNT:TXN-601 | STALE_CD_LEDGER_SYNC:23d_old | STALE_CLAIMS_LOSS_RUN:23d_old,"Quarantined at Step 1 Hygiene Gate (3 issue(s)): CORRUPTED_NEGATIVE_ACTUAL_AMOUNT:TXN-601, STALE_CD_LEDGER_SYNC:23d_old, STALE_CLAIMS_LOSS_RUN:23d_old. AI drafting halted.",2026-12-17
